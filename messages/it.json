@@ -1,0 +1,104 @@
+{
+  "HomePage": {
+    "title": "Ciao mondo!",
+    "description": "Questa è la pagina home della nostra applicazione.",
+    "aboutProject": {
+      "title": "Informazioni su Questo Progetto",
+      "description": "Questa è un'applicazione Next.js 15 multilingue completa costruita con next-intl. Dimostra le migliori pratiche per l'internazionalizzazione includendo:",
+      "features": [
+        "Routing basato su locale con segmenti dinamici",
+        "Pathnames localizzati per l'ottimizzazione SEO",
+        "Integrazione tra componenti server e client",
+        "Generazione statica con generateStaticParams",
+        "Gestione corretta degli errori per locale non supportati",
+        "Traduzioni type-safe con TypeScript"
+      ],
+      "conclusion": "L'applicazione supporta le lingue italiano (predefinito) e inglese, con rilevamento automatico del locale e meccanismi di fallback."
+    }
+  },
+  "AboutPage": {
+    "title": "Chi Siamo",
+    "description": "Questa è la pagina chi siamo della nostra applicazione."
+  },
+  "DocumentationPage": {
+    "title": "Documentazione",
+    "description": "Guida completa all'applicazione Next.js 15 multilingue con next-intl",
+    "sections": {
+      "overview": {
+        "title": "Panoramica",
+        "content": "Questa è un'applicazione Next.js 15 multilingue completa costruita con next-intl e App Router. Dimostra le migliori pratiche per l'internazionalizzazione includendo routing basato su locale, pathnames localizzati e ottimizzazione SEO."
+      },
+      "features": {
+        "title": "Caratteristiche",
+        "list": [
+          "Supporto multilingue (italiano predefinito, inglese)",
+          "Routing basato su locale (/it, /en)",
+          "Pathnames localizzati (/about → /chi-siamo in italiano)",
+          "Cambio lingua interattivo",
+          "Stato di navigazione attivo",
+          "Ottimizzato per SEO con meta tag appropriati",
+          "Generazione statica per le performance",
+          "Supporto completo TypeScript",
+          "Styling moderno con Tailwind CSS"
+        ]
+      },
+      "installation": {
+        "title": "Installazione",
+        "steps": [
+          "Clona il repository",
+          "Installa le dipendenze: npm install",
+          "Avvia il server di sviluppo: npm run dev",
+          "Apri http://localhost:3000 nel tuo browser"
+        ]
+      },
+      "projectStructure": {
+        "title": "Struttura del Progetto",
+        "description": "Il progetto segue le convenzioni Next.js 15 App Router con internazionalizzazione:",
+        "structure": [
+          "app/[locale]/ - Segmento dinamico per il locale",
+          "components/ - Componenti UI riutilizzabili",
+          "messages/ - File di traduzione (en.json, it.json)",
+          "src/i18n/ - Configurazione internazionalizzazione",
+          "middleware.ts - Middleware per gestione locale"
+        ]
+      },
+      "configuration": {
+        "title": "Configurazione",
+        "routing": {
+          "title": "Configurazione Routing",
+          "description": "Configura i locale supportati e i pathnames in src/i18n/routing.ts"
+        },
+        "translations": {
+          "title": "Aggiungere Traduzioni",
+          "description": "Aggiungi nuove traduzioni ai file messages/en.json e messages/it.json"
+        }
+      },
+      "usage": {
+        "title": "Utilizzo",
+        "serverComponents": {
+          "title": "Componenti Server",
+          "description": "Usa getTranslations() per il rendering lato server"
+        },
+        "clientComponents": {
+          "title": "Componenti Client",
+          "description": "Usa useTranslations() per l'interattività lato client"
+        }
+      },
+      "deployment": {
+        "title": "Deploy",
+        "description": "L'applicazione è pronta per il deploy su piattaforme come Vercel, Netlify o qualsiasi servizio di hosting Node.js.",
+        "build": "npm run build",
+        "start": "npm start"
+      },
+      "contributing": {
+        "title": "Contribuire",
+        "description": "Sentiti libero di inviare issue e richieste di miglioramento!"
+      }
+    }
+  },
+  "Navigation": {
+    "home": "Home",
+    "about": "Chi Siamo",
+    "documentation": "Documentazione"
+  }
+}

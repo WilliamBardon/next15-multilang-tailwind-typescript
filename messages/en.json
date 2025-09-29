@@ -1,0 +1,104 @@
+{
+  "HomePage": {
+    "title": "Hello world!",
+    "description": "This is the home page of our application.",
+    "aboutProject": {
+      "title": "About This Project",
+      "description": "This is a complete Next.js 15 multilingual application built with next-intl. It demonstrates best practices for internationalization including:",
+      "features": [
+        "Locale-based routing with dynamic segments",
+        "Localized pathnames for SEO optimization",
+        "Server and client component integration",
+        "Static generation with generateStaticParams",
+        "Proper error handling for unsupported locales",
+        "Type-safe translations with TypeScript"
+      ],
+      "conclusion": "The application supports Italian (default) and English languages, with automatic locale detection and fallback mechanisms."
+    }
+  },
+  "AboutPage": {
+    "title": "About",
+    "description": "This is the about page of our application."
+  },
+  "DocumentationPage": {
+    "title": "Documentation",
+    "description": "Complete guide to the Next.js 15 multilingual application with next-intl",
+    "sections": {
+      "overview": {
+        "title": "Overview",
+        "content": "This is a complete Next.js 15 multilingual application built with next-intl and App Router. It demonstrates best practices for internationalization including locale-based routing, localized pathnames, and proper SEO optimization."
+      },
+      "features": {
+        "title": "Features",
+        "list": [
+          "Multilingual support (Italian default, English)",
+          "Locale-based routing (/it, /en)",
+          "Localized pathnames (/about → /chi-siamo in Italian)",
+          "Interactive language switcher",
+          "Active navigation state",
+          "SEO optimized with proper meta tags",
+          "Static generation for performance",
+          "Full TypeScript support",
+          "Modern Tailwind CSS styling"
+        ]
+      },
+      "installation": {
+        "title": "Installation",
+        "steps": [
+          "Clone the repository",
+          "Install dependencies: npm install",
+          "Start development server: npm run dev",
+          "Open http://localhost:3000 in your browser"
+        ]
+      },
+      "projectStructure": {
+        "title": "Project Structure",
+        "description": "The project follows Next.js 15 App Router conventions with internationalization:",
+        "structure": [
+          "app/[locale]/ - Dynamic locale segment",
+          "components/ - Reusable UI components",
+          "messages/ - Translation files (en.json, it.json)",
+          "src/i18n/ - Internationalization configuration",
+          "middleware.ts - Locale handling middleware"
+        ]
+      },
+      "configuration": {
+        "title": "Configuration",
+        "routing": {
+          "title": "Routing Configuration",
+          "description": "Configure supported locales and pathnames in src/i18n/routing.ts"
+        },
+        "translations": {
+          "title": "Adding Translations",
+          "description": "Add new translations to messages/en.json and messages/it.json files"
+        }
+      },
+      "usage": {
+        "title": "Usage",
+        "serverComponents": {
+          "title": "Server Components",
+          "description": "Use getTranslations() for server-side rendering"
+        },
+        "clientComponents": {
+          "title": "Client Components",
+          "description": "Use useTranslations() for client-side interactivity"
+        }
+      },
+      "deployment": {
+        "title": "Deployment",
+        "description": "The application is ready for deployment on platforms like Vercel, Netlify, or any Node.js hosting service.",
+        "build": "npm run build",
+        "start": "npm start"
+      },
+      "contributing": {
+        "title": "Contributing",
+        "description": "Feel free to submit issues and enhancement requests!"
+      }
+    }
+  },
+  "Navigation": {
+    "home": "Home",
+    "about": "About",
+    "documentation": "Documentation"
+  }
+}
