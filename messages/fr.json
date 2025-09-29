@@ -1,0 +1,104 @@
+{
+  "HomePage": {
+    "title": "Bonjour le monde !",
+    "description": "Ceci est la page d'accueil de notre application.",
+    "aboutProject": {
+      "title": "À propos de ce projet",
+      "description": "Ceci est une application multilingue Next.js 15 complète construite avec next-intl. Elle démontre les meilleures pratiques pour l'internationalisation, notamment :",
+      "features": [
+        "Routage basé sur les paramètres régionaux avec des segments dynamiques",
+        "Noms de chemins localisés pour l'optimisation SEO",
+        "Intégration des composants serveur et client",
+        "Génération statique avec generateStaticParams",
+        "Gestion d'erreurs appropriée pour les paramètres régionaux non pris en charge",
+        "Traductions type-safe avec TypeScript"
+      ],
+      "conclusion": "L'application prend en charge les langues italienne (par défaut) et anglaise, avec détection automatique des paramètres régionaux et mécanismes de fallback."
+    }
+  },
+  "AboutPage": {
+    "title": "À propos",
+    "description": "Ceci est la page à propos de notre application."
+  },
+  "DocumentationPage": {
+    "title": "Documentation",
+    "description": "Guide complet de l'application multilingue Next.js 15 avec next-intl",
+    "sections": {
+      "overview": {
+        "title": "Aperçu",
+        "content": "Ceci est une application multilingue Next.js 15 complète construite avec next-intl et App Router. Elle démontre les meilleures pratiques pour l'internationalisation, notamment le routage basé sur les paramètres régionaux, les noms de chemins localisés et l'optimisation SEO appropriée."
+      },
+      "features": {
+        "title": "Fonctionnalités",
+        "list": [
+          "Support multilingue (italien par défaut, anglais)",
+          "Routage basé sur les paramètres régionaux (/it, /en)",
+          "Noms de chemins localisés (/about → /chi-siamo en italien)",
+          "Commutateur de langue interactif",
+          "État de navigation actif",
+          "Optimisé SEO avec des balises meta appropriées",
+          "Génération statique pour les performances",
+          "Support TypeScript complet",
+          "Style Tailwind CSS moderne"
+        ]
+      },
+      "installation": {
+        "title": "Installation",
+        "steps": [
+          "Cloner le dépôt",
+          "Installer les dépendances : npm install",
+          "Démarrer le serveur de développement : npm run dev",
+          "Ouvrir http://localhost:3000 dans votre navigateur"
+        ]
+      },
+      "projectStructure": {
+        "title": "Structure du projet",
+        "description": "Le projet suit les conventions Next.js 15 App Router avec internationalisation :",
+        "structure": [
+          "app/[locale]/ - Segment de paramètres régionaux dynamique",
+          "components/ - Composants UI réutilisables",
+          "messages/ - Fichiers de traduction (en.json, it.json)",
+          "src/i18n/ - Configuration d'internationalisation",
+          "middleware.ts - Middleware de gestion des paramètres régionaux"
+        ]
+      },
+      "configuration": {
+        "title": "Configuration",
+        "routing": {
+          "title": "Configuration du routage",
+          "description": "Configurer les paramètres régionaux et noms de chemins pris en charge dans src/i18n/routing.ts"
+        },
+        "translations": {
+          "title": "Ajout de traductions",
+          "description": "Ajouter de nouvelles traductions aux fichiers messages/en.json et messages/it.json"
+        }
+      },
+      "usage": {
+        "title": "Utilisation",
+        "serverComponents": {
+          "title": "Composants serveur",
+          "description": "Utiliser getTranslations() pour le rendu côté serveur"
+        },
+        "clientComponents": {
+          "title": "Composants client",
+          "description": "Utiliser useTranslations() pour l'interactivité côté client"
+        }
+      },
+      "deployment": {
+        "title": "Déploiement",
+        "description": "L'application est prête pour le déploiement sur des plateformes comme Vercel, Netlify ou tout service d'hébergement Node.js.",
+        "build": "npm run build",
+        "start": "npm start"
+      },
+      "contributing": {
+        "title": "Contribution",
+        "description": "N'hésitez pas à soumettre des problèmes et des demandes d'amélioration !"
+      }
+    }
+  },
+  "Navigation": {
+    "home": "Accueil",
+    "about": "À propos",
+    "documentation": "Documentation"
+  }
+}

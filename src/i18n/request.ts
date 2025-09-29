@@ -3,7 +3,7 @@ import {hasLocale} from 'next-intl';
 
 export default getRequestConfig(async ({requestLocale}) => {
   const requested = await requestLocale;
-  const locale = hasLocale(['en', 'it'], requested)
+  const locale = hasLocale(['en', 'it', 'fr', 'es'], requested)
     ? requested
     : 'it';
 

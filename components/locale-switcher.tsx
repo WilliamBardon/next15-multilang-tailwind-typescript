@@ -12,19 +12,26 @@ export default function LocaleSwitcher() {
     router.replace(pathname, {locale: nextLocale});
   };
 
+  const locales = [
+    { code: 'it', name: 'Italiano' },
+    { code: 'en', name: 'English' },
+    { code: 'fr', name: 'Français' },
+    { code: 'es', name: 'Español' }
+  ];
+
   return (
     <div className="flex space-x-2">
-      {['it', 'en'].map((locale) => (
+      {locales.map((locale) => (
         <button
-          key={locale}
-          onClick={() => onSelectChange(locale)}
+          key={locale.code}
+          onClick={() => onSelectChange(locale.code)}
           className={`px-3 py-2 rounded-md text-sm font-medium transition-colors ${
-            activeLocale === locale
+            activeLocale === locale.code
               ? 'bg-blue-500 text-white'
               : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
           }`}
         >
-          {locale.toUpperCase()}
+          {locale.name}
         </button>
       ))}
     </div>
